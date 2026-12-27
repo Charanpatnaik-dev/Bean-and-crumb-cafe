@@ -1,0 +1,6 @@
+{
+  "name": "Bean & Crumb Cafe",
+  "description": "Warm minimalist digital menu and WhatsApp ordering experience for Bean & Crumb Cafe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
