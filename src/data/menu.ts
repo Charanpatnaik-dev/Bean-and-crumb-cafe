@@ -31,12 +31,12 @@ export const CAFE_INFO = {
   whatsappNumber: '91XXXXXXXXXX',
   phoneDisplay: '+91 98450 00000',
   email: 'hello@beanandcrumb.cafe',
-  heroImage: `${ASSET}hero_bean_crumb_cafe_1797686137138.jpg',
+  heroImage: `${ASSET}hero_bean_crumb_cafe_1797686137138.jpg`,
 };
 
 export const CRAFT_IMAGES = {
-  roastery: `${ASSET}craft_roastery_beans_1797990834776.jpg',
-  pastry: `${ASSET}craft_laminating_pastry_1797990836974.jpg',
+  roastery: `${ASSET}craft_roastery_beans_1797990834776.jpg`,
+  pastry: `${ASSET}craft_laminating_pastry_1797990836974.jpg`,
 };
 
 export const MENU_CATEGORIES: MenuCategory[] = [
@@ -55,7 +55,7 @@ export const MENU_ITEMS: MenuItem[] = [
     description:
       'Hand-brewed Chikmagalur medium roast with toasted hazelnut, raw honey, and bright orange peel notes.',
     price: 220,
-    image: `${ASSET}menu_pour_over_1797686137297.jpg',
+    image: `${ASSET}menu_pour_over_1797686137297.jpg`,
     servingNote: '250 ml Â· Hot',
   },
   {
@@ -65,7 +65,7 @@ export const MENU_ITEMS: MenuItem[] = [
     description:
       'Double ristretto folded beneath velvety micro-foamed milk with a balanced dark cocoa finish.',
     price: 195,
-    image: `${ASSET}menu_flat_white_1797686135265.jpg',
+    image: `${ASSET}menu_flat_white_1797686135265.jpg`,
     servingNote: '180 ml Â· Hot',
   },
   {
@@ -75,7 +75,7 @@ export const MENU_ITEMS: MenuItem[] = [
     description:
       'Eighteen-hour slow-steeped dark roast layered over crisp botanical tonic, dried orange, and rosemary.',
     price: 240,
-    image: `${ASSET}menu_cold_brew_tonic_1797686137130.jpg',
+    image: `${ASSET}menu_cold_brew_tonic_1797686137130.jpg`,
     servingNote: '300 ml Â· Iced',
   },
   {
@@ -85,7 +85,7 @@ export const MENU_ITEMS: MenuItem[] = [
     description:
       'Slow-fermented laminated pastry baked fresh each morning until shattering, airy, and deeply golden.',
     price: 165,
-    image: `${ASSET}menu_croissant_1797686136949.jpg',
+    image: `${ASSET}menu_croissant_1797686136949.jpg`,
     servingNote: 'Baked daily',
   },
   {
@@ -95,7 +95,7 @@ export const MENU_ITEMS: MenuItem[] = [
     description:
       'Crisp croissant dough spiraled with freshly crushed green cardamom and caramelized raw cane sugar.',
     price: 150,
-    image: `${ASSET}menu_cardamom_bun_1797686137619.jpg',
+    image: `${ASSET}menu_cardamom_bun_1797686137619.jpg`,
     servingNote: 'Warm from the oven',
   },
   {
@@ -117,8 +117,8 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 320,
     regularPrice: 360,
     pairedImages: [
-      `${ASSET}menu_flat_white_1797686135265.jpg',
-      `${ASSET}menu_croissant_1797686136949.jpg',
+      `${ASSET}menu_flat_white_1797686135265.jpg`,
+      `${ASSET}menu_croissant_1797686136949.jpg`,
     ],
     servingNote: 'Coffee + Pastry',
   },
@@ -131,8 +131,8 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 345,
     regularPrice: 390,
     pairedImages: [
-      `${ASSET}menu_cold_brew_tonic_1797686137130.jpg',
-      `${ASSET}menu_cardamom_bun_1797686137619.jpg',
+      `${ASSET}menu_cold_brew_tonic_1797686137130.jpg`,
+      `${ASSET}menu_cardamom_bun_1797686137619.jpg`,
     ],
     servingNote: 'Iced Coffee + Bake',
   },
@@ -143,7 +143,7 @@ export const MENU_ITEMS: MenuItem[] = [
     description:
       'Washed single-estate medium roast with toasted almond, soft caramel sweetness, and delicate mandarin notes.',
     price: 620,
-    image: `${ASSET}menu_beans_estate_1797990836464.jpg',
+    image: `${ASSET}menu_beans_estate_1797990836464.jpg`,
     servingNote: '250g Â· Whole Bean',
   },
   {
@@ -153,7 +153,7 @@ export const MENU_ITEMS: MenuItem[] = [
     description:
       'Small-batch dark roast crafted for velvety crema, bittersweet cacao, and lingering roasted hazelnut depth.',
     price: 680,
-    image: `${ASSET}menu_beans_espresso_1797990837042.jpg',
+    image: `${ASSET}menu_beans_espresso_1797990837042.jpg`,
     servingNote: '250g Â· Whole Bean',
   },
 ];
