@@ -159,7 +159,7 @@ export const MENU_ITEMS: MenuItem[] = [
 ];
 
 export function formatINR(amount: number): string {
-  return `â‚¹${amount.toLocaleString('en-IN')}`;
+  return `₹${amount.toLocaleString('en-IN')}`;
 }
 
 export function buildOrderMessage(entries: CartEntry[], note: string): string {
