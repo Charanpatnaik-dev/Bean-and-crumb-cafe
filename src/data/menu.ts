@@ -1,3 +1,4 @@
+﻿const ASSET = `${import.meta.env.BASE_URL}src/assets/images/`;
 export type MenuCategory = 'All' | 'Coffee' | 'Morning Bakes' | 'Seasonal' | 'Beans';
 
 export type ItemCategory = Exclude<MenuCategory, 'All'>;
@@ -25,17 +26,17 @@ export const CAFE_INFO = {
   shortName: 'Bean & Crumb',
   neighborhood: 'Indiranagar, Bengaluru',
   address: '14, 12th Main Road, HAL 2nd Stage, Indiranagar, Bengaluru 560038',
-  hours: 'Open daily · 7:30 AM – 9:30 PM',
-  hoursShort: 'Daily · 7:30 AM – 9:30 PM',
+  hours: 'Open daily Â· 7:30 AM â€“ 9:30 PM',
+  hoursShort: 'Daily Â· 7:30 AM â€“ 9:30 PM',
   whatsappNumber: '91XXXXXXXXXX',
   phoneDisplay: '+91 98450 00000',
   email: 'hello@beanandcrumb.cafe',
-  heroImage: '/src/assets/images/hero_bean_crumb_cafe_1797686137138.jpg',
+  heroImage: `${ASSET}hero_bean_crumb_cafe_1797686137138.jpg',
 };
 
 export const CRAFT_IMAGES = {
-  roastery: '/src/assets/images/craft_roastery_beans_1797990834776.jpg',
-  pastry: '/src/assets/images/craft_laminating_pastry_1797990836974.jpg',
+  roastery: `${ASSET}craft_roastery_beans_1797990834776.jpg',
+  pastry: `${ASSET}craft_laminating_pastry_1797990836974.jpg',
 };
 
 export const MENU_CATEGORIES: MenuCategory[] = [
@@ -54,8 +55,8 @@ export const MENU_ITEMS: MenuItem[] = [
     description:
       'Hand-brewed Chikmagalur medium roast with toasted hazelnut, raw honey, and bright orange peel notes.',
     price: 220,
-    image: '/src/assets/images/menu_pour_over_1797686137297.jpg',
-    servingNote: '250 ml · Hot',
+    image: `${ASSET}menu_pour_over_1797686137297.jpg',
+    servingNote: '250 ml Â· Hot',
   },
   {
     id: 'classic-flat-white',
@@ -64,8 +65,8 @@ export const MENU_ITEMS: MenuItem[] = [
     description:
       'Double ristretto folded beneath velvety micro-foamed milk with a balanced dark cocoa finish.',
     price: 195,
-    image: '/src/assets/images/menu_flat_white_1797686135265.jpg',
-    servingNote: '180 ml · Hot',
+    image: `${ASSET}menu_flat_white_1797686135265.jpg',
+    servingNote: '180 ml Â· Hot',
   },
   {
     id: 'cold-brew-tonic',
@@ -74,8 +75,8 @@ export const MENU_ITEMS: MenuItem[] = [
     description:
       'Eighteen-hour slow-steeped dark roast layered over crisp botanical tonic, dried orange, and rosemary.',
     price: 240,
-    image: '/src/assets/images/menu_cold_brew_tonic_1797686137130.jpg',
-    servingNote: '300 ml · Iced',
+    image: `${ASSET}menu_cold_brew_tonic_1797686137130.jpg',
+    servingNote: '300 ml Â· Iced',
   },
   {
     id: 'brown-butter-croissant',
@@ -84,7 +85,7 @@ export const MENU_ITEMS: MenuItem[] = [
     description:
       'Slow-fermented laminated pastry baked fresh each morning until shattering, airy, and deeply golden.',
     price: 165,
-    image: '/src/assets/images/menu_croissant_1797686136949.jpg',
+    image: `${ASSET}menu_croissant_1797686136949.jpg',
     servingNote: 'Baked daily',
   },
   {
@@ -94,7 +95,7 @@ export const MENU_ITEMS: MenuItem[] = [
     description:
       'Crisp croissant dough spiraled with freshly crushed green cardamom and caramelized raw cane sugar.',
     price: 150,
-    image: '/src/assets/images/menu_cardamom_bun_1797686137619.jpg',
+    image: `${ASSET}menu_cardamom_bun_1797686137619.jpg',
     servingNote: 'Warm from the oven',
   },
   {
@@ -105,7 +106,7 @@ export const MENU_ITEMS: MenuItem[] = [
       'Buttery shortcrust shell filled with roasted almond cream, subtle vanilla bean, and toasted flaked almonds.',
     price: 210,
     illustration: 'almond-tart',
-    servingNote: 'Single slice · Eggless',
+    servingNote: 'Single slice Â· Eggless',
   },
   {
     id: 'the-morning-ritual',
@@ -116,8 +117,8 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 320,
     regularPrice: 360,
     pairedImages: [
-      '/src/assets/images/menu_flat_white_1797686135265.jpg',
-      '/src/assets/images/menu_croissant_1797686136949.jpg',
+      `${ASSET}menu_flat_white_1797686135265.jpg',
+      `${ASSET}menu_croissant_1797686136949.jpg',
     ],
     servingNote: 'Coffee + Pastry',
   },
@@ -130,8 +131,8 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 345,
     regularPrice: 390,
     pairedImages: [
-      '/src/assets/images/menu_cold_brew_tonic_1797686137130.jpg',
-      '/src/assets/images/menu_cardamom_bun_1797686137619.jpg',
+      `${ASSET}menu_cold_brew_tonic_1797686137130.jpg',
+      `${ASSET}menu_cardamom_bun_1797686137619.jpg',
     ],
     servingNote: 'Iced Coffee + Bake',
   },
@@ -142,8 +143,8 @@ export const MENU_ITEMS: MenuItem[] = [
     description:
       'Washed single-estate medium roast with toasted almond, soft caramel sweetness, and delicate mandarin notes.',
     price: 620,
-    image: '/src/assets/images/menu_beans_estate_1797990836464.jpg',
-    servingNote: '250g · Whole Bean',
+    image: `${ASSET}menu_beans_estate_1797990836464.jpg',
+    servingNote: '250g Â· Whole Bean',
   },
   {
     id: 'indiranagar-house-espresso',
@@ -152,19 +153,19 @@ export const MENU_ITEMS: MenuItem[] = [
     description:
       'Small-batch dark roast crafted for velvety crema, bittersweet cacao, and lingering roasted hazelnut depth.',
     price: 680,
-    image: '/src/assets/images/menu_beans_espresso_1797990837042.jpg',
-    servingNote: '250g · Whole Bean',
+    image: `${ASSET}menu_beans_espresso_1797990837042.jpg',
+    servingNote: '250g Â· Whole Bean',
   },
 ];
 
 export function formatINR(amount: number): string {
-  return `₹${amount.toLocaleString('en-IN')}`;
+  return `â‚¹${amount.toLocaleString('en-IN')}`;
 }
 
 export function buildOrderMessage(entries: CartEntry[], note: string): string {
   const lines = entries.map(({ item, quantity }) => {
     const lineTotal = item.price * quantity;
-    return `• ${quantity} × ${item.name} — ${formatINR(lineTotal)}`;
+    return `â€¢ ${quantity} Ã— ${item.name} â€” ${formatINR(lineTotal)}`;
   });
 
   const total = entries.reduce((sum, entry) => sum + entry.item.price * entry.quantity, 0);
@@ -191,3 +192,4 @@ export function buildWhatsAppUrl(entries: CartEntry[], note: string): string {
   const message = buildOrderMessage(entries, note);
   return `https://wa.me/${CAFE_INFO.whatsappNumber}?text=${encodeURIComponent(message)}`;
 }
+

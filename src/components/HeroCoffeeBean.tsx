@@ -14,8 +14,8 @@ interface HeroCoffeeBeanProps {
   pointerY: ReturnType<typeof useMotionValue<number>>;
 }
 
-const BEAN_WEBP = '/src/assets/images/hero_arabica_bean_transparent.webp';
-const BEAN_PNG = '/src/assets/images/hero_arabica_bean_transparent.png';
+const BEAN_WEBP = `${import.meta.env.BASE_URL}src/assets/images/hero_arabica_bean_transparent.webp`;
+const BEAN_PNG = `${import.meta.env.BASE_URL}src/assets/images/hero_arabica_bean_transparent.png`;
 
 export function HeroCoffeeBean({ heroRef, pointerX, pointerY }: HeroCoffeeBeanProps) {
   const prefersReducedMotion = useReducedMotion();
